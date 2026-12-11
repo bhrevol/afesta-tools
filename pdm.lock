@@ -929,23 +929,22 @@ files = [
 
 [[package]]
 name = "fake-winreg"
-version = "1.11.0"
+version = "1.12.0"
 requires_python = ">=3.10"
 summary = "A fake Windows registry for testing registry-related code on non-Windows platforms"
 groups = ["default", "tests"]
 dependencies = [
     "click>=8.5.1",
     "lib-cli-exit-tools>=2.5.0",
-    "lib-layered-config>=9.0.3",
+    "lib-layered-config>=9.0.4",
     "lib-log-rich>=8.2.2",
-    "orjson>=3.13.0",
-    "pydantic>=2.14.3",
+    "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
     "rich-click>=1.9.9",
 ]
 files = [
-    {file = "fake_winreg-1.11.0-py3-none-any.whl", hash = "sha256:21809fd66872a0e8de5e935b754816d1a01d71e0f9f9ea1e7b7314d7fbc22f26"},
-    {file = "fake_winreg-1.11.0.tar.gz", hash = "sha256:51d17731e50f5d7f58540bae325655b4436696f4417c274e069f4b78f702b835"},
+    {file = "fake_winreg-1.12.0-py3-none-any.whl", hash = "sha256:a87c082ba36a5e9b15297b25e25692941c33bf9cc1eaa05901f1b1299d03a80f"},
+    {file = "fake_winreg-1.12.0.tar.gz", hash = "sha256:ba149c9aa8c350bfbe7fcd165f0f8350c21d73c84f6c7ee553bfd4d3bd7d7637"},
 ]
 
 [[package]]
@@ -1190,7 +1189,7 @@ files = [
 
 [[package]]
 name = "lib-layered-config"
-version = "9.0.3"
+version = "9.0.4"
 requires_python = ">=3.10"
 summary = "Cross-platform layered configuration loader for Python"
 groups = ["default", "tests"]
@@ -1202,8 +1201,8 @@ dependencies = [
     "tomli>=2.5.0; python_version == \"3.14\"",
 ]
 files = [
-    {file = "lib_layered_config-9.0.3-py3-none-any.whl", hash = "sha256:a089f0ef586b3ddf8d113798e139970bd584bb67a22c757a3575f1bf558f6c3e"},
-    {file = "lib_layered_config-9.0.3.tar.gz", hash = "sha256:ccfb21baab23426069b0de6e9acf39d5256a72bb94b116d4a6d72d370c25a689"},
+    {file = "lib_layered_config-9.0.4-py3-none-any.whl", hash = "sha256:97aa1a4e0186f1a0ce1f10d3700641f3cfb01da38c275e0ea8a73371f8190e98"},
+    {file = "lib_layered_config-9.0.4.tar.gz", hash = "sha256:fd7f79d9e4f1179a3c21a2c335620a1f3ae37b8e1548b56d6ef6a8a0d3e254f0"},
 ]
 
 [[package]]
@@ -1925,6 +1924,7 @@ version = "3.13.0"
 requires_python = ">=3.10"
 summary = "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
 groups = ["default", "tests"]
+marker = "python_version < \"3.14\""
 files = [
     {file = "orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:948bad47f2e2e43527f14248364a0e5dee26dd3184691010ec4a1ebeb0fd6771"},
     {file = "orjson-3.13.0-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:1807c2fa49d393c7ee95fd1ef1b39cbb24aa3ccd81f30b84503ba59407666960"},
