@@ -929,7 +929,7 @@ files = [
 
 [[package]]
 name = "fake-winreg"
-version = "1.12.0"
+version = "1.13.0"
 requires_python = ">=3.10"
 summary = "A fake Windows registry for testing registry-related code on non-Windows platforms"
 groups = ["default", "tests"]
@@ -938,13 +938,14 @@ dependencies = [
     "lib-cli-exit-tools>=2.5.0",
     "lib-layered-config>=9.0.4",
     "lib-log-rich>=8.2.2",
+    "orjson>=3.13.0",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
     "rich-click>=1.9.9",
 ]
 files = [
-    {file = "fake_winreg-1.12.0-py3-none-any.whl", hash = "sha256:a87c082ba36a5e9b15297b25e25692941c33bf9cc1eaa05901f1b1299d03a80f"},
-    {file = "fake_winreg-1.12.0.tar.gz", hash = "sha256:ba149c9aa8c350bfbe7fcd165f0f8350c21d73c84f6c7ee553bfd4d3bd7d7637"},
+    {file = "fake_winreg-1.13.0-py3-none-any.whl", hash = "sha256:b0c78350af2e1936a1bf67a865c3b37a7318ae94f6c160254985efa16488eae0"},
+    {file = "fake_winreg-1.13.0.tar.gz", hash = "sha256:ce31560bb75b1442466941ce22299d83ea942982bfa1881aea9f35f755102df6"},
 ]
 
 [[package]]
@@ -1924,7 +1925,6 @@ version = "3.13.0"
 requires_python = ">=3.10"
 summary = "Fast, correct Python JSON library supporting dataclasses, datetimes, and numpy"
 groups = ["default", "tests"]
-marker = "python_version < \"3.14\""
 files = [
     {file = "orjson-3.13.0-cp311-cp311-macosx_10_15_x86_64.macosx_11_0_arm64.macosx_10_15_universal2.whl", hash = "sha256:948bad47f2e2e43527f14248364a0e5dee26dd3184691010ec4a1ebeb0fd6771"},
     {file = "orjson-3.13.0-cp311-cp311-macosx_15_0_arm64.whl", hash = "sha256:1807c2fa49d393c7ee95fd1ef1b39cbb24aa3ccd81f30b84503ba59407666960"},
